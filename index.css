@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #ffffff;
+  font-family: sans-serif;
+}
+
+.nav-contant {
+  /* background-color: red; */
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+
+  h1 {
+    font-size: 34px;
+  }
+
+  ul {
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 18px;
+    li {
+      cursor: pointer;
+    }
+    li:hover {
+      color: #56cfe1;
+    }
+  }
+  a {
+    text-decoration: none;
+
+    i {
+      color: black;
+      font-size: 24px;
+      margin-left: 14px;
+    }
+  }
+}
+.section-1 {
+  background-image: url(./images/fashion\ designer.webp);
+  /* background-position: center; */
+  /* background-repeat: no-repeat; */
+  background-size: cover;
+
+  .section-child-1 {
+    max-width: 1200px;
+    margin: auto;
+    height: 540px;
+    margin-top: 10px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+
+    p {
+      font-size: 20px;
+    }
+    h1 {
+      font-size: 60px;
+    }
+    .section-btn-1 button {
+      padding: 12px 50px;
+      font-size: 20px;
+      background-color: #333333;
+      color: white;
+      border-radius: 30px;
+      cursor: pointer;
+      border: none;
+    }
+    .section-btn-1 button:hover {
+      background-color: #56cfe1;
+    }
+  }
+}
